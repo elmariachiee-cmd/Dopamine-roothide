@@ -133,6 +133,7 @@
     @6,
     @7,
     @8,
+    @12,
     ];
 }
 
@@ -146,6 +147,7 @@
         [NSString stringWithFormat:@"3x (%@)", DOLocalizedString(@"Recommended")],
         @"3.5x",
         @"4x",
+        @"6x",
     ];
 }
 
